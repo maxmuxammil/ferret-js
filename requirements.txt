@@ -1,0 +1,10 @@
+# Core dependencies
+requests>=2.28.0
+colorama>=0.4.4
+tqdm>=4.64.0
+
+# Rich library for enhanced TUI/dashboard
+rich>=13.0.0
+
+# Optional: cloudscraper for bypassing protection (Cloudflare)
+cloudscraper>=1.2.60
