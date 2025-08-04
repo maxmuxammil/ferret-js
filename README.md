@@ -52,7 +52,7 @@ go install github.com/tomnomnom/waybackurls@latest
 
 ### Clone Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/maxmuxammil/ferret-js
 cd ferretjs
 ```
 
@@ -209,7 +209,7 @@ Each log file contains:
 ### Burp Suite Integration
 ```bash
 # Configure Burp proxy
-python3 ferretjs.py -u https://example.com --proxy http://127.0.0.1:8080 --no-verify-ssl -e
+python3 ferretjs.py -e -u https://example.com --proxy http://127.0.0.1:8080 --no-verify-ssl
 ```
 
 ## ⚠️ Security Considerations
@@ -289,10 +289,6 @@ python3 ferretjs.py -u https://target.com \
 
 Contributions are welcome! Please feel free to submit issues, feature requests, or pull requests.
 
-## 📄 License
-
-This tool is for educational and authorized security testing purposes only. Users are responsible for complying with applicable laws and regulations.
-
 ## 🙏 Acknowledgments
 
 - **Max Muxammil** - Original creator and maintainer
@@ -306,6 +302,10 @@ This tool is for educational and authorized security testing purposes only. User
 ![FerretJS](images/screenshot.png)
 
 ![FerretJS - Report_Template](images/report_sample.png)
+
+## 📄 License
+
+This tool is for educational and authorized security testing purposes only. Users are responsible for complying with applicable laws and regulations.
 
 ---
 
