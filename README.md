@@ -85,7 +85,7 @@ python3 ferretjs.py -u https://example.com -cs --random-agent -e
 python3 ferretjs.py -u https://example.com --proxy http://127.0.0.1:8080 --no-verify-ssl -e
 
 # FlareSolverr for advanced protection bypass
-python3 ferretjs.py -u https://example.com -fs --flare-url http://127.0.0.1:8191 -e
+python3 ferretjs.py -u https://example.com --flare-url http://127.0.0.1:8191 -e
 
 # Debug mode with detailed logging
 python3 ferretjs.py -u https://example.com -e --debug
